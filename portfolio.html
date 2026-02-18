@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Бауыржан Бектемиров — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Unbounded:wght@300;400;700;900&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-trail" id="cursorTrail"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">BB/</div>
+  <ul>
+    <li><a href="#about">О себе</a></li>
+    <li><a href="#skills">Навыки</a></li>
+    <li><a href="#projects">Проекты</a></li>
+    <li><a href="#contact">Контакты</a></li>
+  </ul>
+  <div class="lang-switcher">
+    <button class="lang-btn active" data-lang="ru">RU</button>
+    <button class="lang-btn" data-lang="en">EN</button>
+    <button class="lang-btn" data-lang="kz">KZ</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="hero-tag">
+      <span class="hero-dot"></span>
+      ⚡ Ищу стажировку · Павлодар, Казахстан
+    </div>
+
+    <h1>
+      <span class="name-line">Бауыржан</span>
+      <span class="name-line">Бектемиров</span>
+    </h1>
+
+    <div class="typing-wrapper">
+      <span id="typingText"></span><span class="typing-cursor"></span>
+    </div>
+
+    <p class="hero-sub">
+      Fullstack разработчик · Студент · Создаю сайты, веб-приложения и игры.
+    </p>
+
+    <div class="visit-counter">
+      <span class="visit-label">👁 Посетителей сегодня:</span>
+      <span class="visit-num" id="visitCount">0</span>
+    </div>
+
+    <div class="hero-actions">
+      <a href="#projects" class="btn-primary">Мои проекты →</a>
+      <a href="#contact" class="btn-secondary">Связаться</a>
+    </div>
+
+    <div class="stats-row">
+      <div class="stat">
+        <div class="stat-num">3+</div>
+        <div class="stat-label">Проекта</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">4</div>
+        <div class="stat-label">Технологии</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">∞</div>
+        <div class="stat-label">Желания учиться</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="avatar-ring"></div>
+    <div class="avatar-inner">
+      <div class="avatar-initials">BB</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-label">// 01 — О себе</div>
+  <h2 class="section-title">Кто я такой</h2>
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p>Привет! Меня зовут <span>Бауыржан</span> — я из <span>Павлодара, Казахстан</span>. Увлекаюсь разработкой с душой: создаю веб-сайты, изучаю языки программирования и иногда разрабатываю игры просто для себя.</p>
+      <p>Как <span>Fullstack-разработчик</span> я стараюсь охватывать и клиентскую, и серверную стороны. Мне интересно создавать вещи, которые реально работают и помогают людям.</p>
+      <p>Активно <span>ищу стажировку</span>, чтобы применить знания на практике, вырасти в команде и внести вклад в реальные продукты.</p>
+    </div>
+    <div class="about-info reveal">
+      <div class="info-item">
+        <div class="info-icon">📍</div>
+        <div><div class="info-label">Город</div><div class="info-value">Павлодар, Казахстан</div></div>
+      </div>
+      <div class="info-item">
+        <div class="info-icon">🎓</div>
+        <div><div class="info-label">Статус</div><div class="info-value">Студент · Fullstack разработчик</div></div>
+      </div>
+      <div class="info-item">
+        <div class="info-icon">🎮</div>
+        <div><div class="info-label">Увлечения</div><div class="info-value">Веб-разработка · Геймдев · Компьютерная графика</div></div>
+      </div>
+      <div class="info-item">
+        <div class="info-icon">🚀</div>
+        <div><div class="info-label">Цель</div><div class="info-value">Найти стажировку и развиться как разработчик</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-label">// 02 — Навыки</div>
+  <h2 class="section-title">Мои технологии</h2>
+  <div class="skills-grid">
+    <div class="skill-card reveal" style="--accent-color:#e34c26;" data-fill="80">
+      <div class="skill-icon">🌐</div>
+      <div class="skill-name">HTML / CSS</div>
+      <div class="skill-level" style="color:#e34c26;">Базовый → Уверенный</div>
+      <div class="skill-bar"><div class="skill-fill" style="background:#e34c26;"></div></div>
+    </div>
+    <div class="skill-card reveal" style="--accent-color:#f7d02c;" data-fill="40">
+      <div class="skill-icon">🐍</div>
+      <div class="skill-name">Python</div>
+      <div class="skill-level" style="color:#f7d02c;">В процессе изучения</div>
+      <div class="skill-bar"><div class="skill-fill" style="background:#f7d02c;"></div></div>
+    </div>
+    <div class="skill-card reveal" style="--accent-color:#00599c;" data-fill="35">
+      <div class="skill-icon">⚙️</div>
+      <div class="skill-name">C++</div>
+      <div class="skill-level" style="color:#00599c;">В процессе изучения</div>
+      <div class="skill-bar"><div class="skill-fill" style="background:#00599c;"></div></div>
+    </div>
+    <div class="skill-card reveal" style="--accent-color:#ff6b35;" data-fill="50">
+      <div class="skill-icon">🎨</div>
+      <div class="skill-name">Компьютерная графика</div>
+      <div class="skill-level" style="color:#ff6b35;">Средний уровень</div>
+      <div class="skill-bar"><div class="skill-fill" style="background:#ff6b35;"></div></div>
+    </div>
+    <div class="skill-card reveal" style="--accent-color:#10b981;" data-fill="45">
+      <div class="skill-icon">🎮</div>
+      <div class="skill-name">Gamedev</div>
+      <div class="skill-level" style="color:#10b981;">Хобби · Pet-проекты</div>
+      <div class="skill-bar"><div class="skill-fill" style="background:#10b981;"></div></div>
+    </div>
+    <div class="skill-card reveal" style="--accent-color:#f05032;" data-fill="55">
+      <div class="skill-icon">🔧</div>
+      <div class="skill-name">Git</div>
+      <div class="skill-level" style="color:#f05032;">Базовый</div>
+      <div class="skill-bar"><div class="skill-fill" style="background:#f05032;"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-label">// 03 — Проекты</div>
+  <h2 class="section-title">Что я создал</h2>
+  <div class="projects-grid">
+    <div class="project-card reveal">
+      <div class="project-num">01</div>
+      <div class="project-tag">Коммерческий · Клиентский проект</div>
+      <div class="project-title">Saida Plaza — ТЦ</div>
+      <div class="project-desc">Сайт для торгово-развлекательного комплекса Saida Plaza. Актовый зал с банкетными услугами, ресторан и тренажёрный зал. Разработан для привлечения клиентов.</div>
+      <div class="project-tech">
+        <span class="tech-badge">HTML</span><span class="tech-badge">CSS</span><span class="tech-badge">JavaScript</span>
+      </div>
+    </div>
+    <div class="project-card reveal">
+      <div class="project-num">02</div>
+      <div class="project-tag">Коммерческий · Клиентский проект</div>
+      <div class="project-title">AEA Engineering</div>
+      <div class="project-desc">Корпоративный сайт для строительной компании AEA Engineering. Строительство зданий, школ, детских площадок и других объектов.</div>
+      <div class="project-tech">
+        <span class="tech-badge">HTML</span><span class="tech-badge">CSS</span><span class="tech-badge">JavaScript</span>
+      </div>
+    </div>
+    <div class="project-card reveal">
+      <div class="project-num">03</div>
+      <div class="project-tag">Учебный · Дипломный проект</div>
+      <div class="project-title">Дипломный проект</div>
+      <div class="project-desc">Веб-проект для защиты диплома. Включает проектирование интерфейса, написание кода и представление готового продукта.</div>
+      <div class="project-tech">
+        <span class="tech-badge">HTML</span><span class="tech-badge">CSS</span><span class="tech-badge">JS</span>
+      </div>
+    </div>
+    <div class="project-card reveal">
+      <div class="project-num">04</div>
+      <div class="project-tag">Хобби · Pet-проект</div>
+      <div class="project-title">Игры — личные проекты</div>
+      <div class="project-desc">Несколько игровых проектов в свободное время. Помогает лучше понять логику программирования, работу с графикой и создание интерактивных систем.</div>
+      <div class="project-tech">
+        <span class="tech-badge">Gamedev</span><span class="tech-badge">Графика</span><span class="tech-badge">Логика</span>
+      </div>
+    </div>
+    <div class="project-card reveal">
+      <div class="project-num">05</div>
+      <div class="project-tag">Учебный · Практика</div>
+      <div class="project-title">Учебные сайты</div>
+      <div class="project-desc">Несколько сайтов, созданных в процессе обучения. Каждый проект — шаг вперёд в понимании HTML, CSS и основ JavaScript.</div>
+      <div class="project-tech">
+        <span class="tech-badge">HTML</span><span class="tech-badge">CSS</span><span class="tech-badge">Практика</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-label">// 04 — Контакты</div>
+  <h2 class="section-title">Свяжитесь со мной</h2>
+  <div class="contact-grid">
+    <div class="contact-info-col reveal">
+      <p class="contact-desc">Ищу стажировку или возможность для сотрудничества. Готов учиться и работать в команде!</p>
+      <div class="contact-links">
+        <a href="https://github.com/" target="_blank" class="contact-card">
+          <div class="contact-card-icon">🐙</div>
+          <div>
+            <div class="contact-card-label">GitHub</div>
+            <div class="contact-card-value">github.com/baurzhan</div>
+          </div>
+        </a>
+        <div class="contact-card">
+          <div class="contact-card-icon">📍</div>
+          <div>
+            <div class="contact-card-label">Город</div>
+            <div class="contact-card-value">Павлодар, Казахстан</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-form-col reveal">
+      <div class="form-title">Написать мне</div>
+      <form id="contactForm">
+        <div class="form-group">
+          <label class="form-label">Ваше имя</label>
+          <input id="formName" class="form-input" type="text" placeholder="Ваше имя" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input id="formEmail" class="form-input" type="email" placeholder="Email" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Сообщение</label>
+          <textarea id="formMsg" class="form-textarea" placeholder="Сообщение" required></textarea>
+        </div>
+        <button type="submit" class="form-btn">Отправить →</button>
+        <div class="form-success" id="formSuccess"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 <span class="footer-accent">Бауыржан Бектемиров</span></p>
+  <p>Разработано с ❤️ в <span class="footer-accent">Павлодаре</span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
